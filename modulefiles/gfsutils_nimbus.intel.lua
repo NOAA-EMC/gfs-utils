@@ -4,7 +4,7 @@ Build environment for GFS utilities on Nimbus with Intel oneAPI (ifx) compilers
 
 -- Module paths and versions default to the Nimbus Spack stack.
 prepend_path("MODULEPATH", os.getenv("intel_modulepath") or "/opt/intel/oneapi/modulefiles")
-prepend_path("MODULEPATH", os.getenv("stack_core_path") or "/lfs/work/alexander_richert/stack/spack-stack/envs/nco-sci-oneapi-2026.1.0/modules_flat/Core")
+prepend_path("MODULEPATH", os.getenv("stack_core_path") or "/lfs-c1b/work/alexander_richert/stack/spack-stack/envs/nco-sci-oneapi-2026.1.0/modules_flat/Core")
 
 local tcm_ver=os.getenv("tcm_ver") or "1.5"
 local stack_intel_ver=os.getenv("stack_intel_ver") or "2026.1.1"
